@@ -1,6 +1,28 @@
 {
   "videos": [
     {
+      "videoId": "tafA7EZIp3M",
+      "title": "Xu Chi Game Mobile Mi (ct truyn 7 vin ngc rng)",
+      "title_original": "Xu Chi Game Mobile Mi (ct truyn 7 vin ngc rng)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-11-29T03:33:38Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tafA7EZIp3M/maxresdefault.jpg"
+    },
+    {
+      "videoId": "ev7-tecV4YI",
+      "title": "TOP 5 Tướng Khắc Chế Airi, Kèo Meta S4 2026, TNG",
+      "title_original": "TOP 5 Tướng Khắc Chế Airi, Kèo Meta S4 2026, TNG",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-11-29T03:23:50Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ev7-tecV4YI/maxresdefault.jpg"
+    },
+    {
       "videoId": "ZKdQrtu1kVQ",
       "title": "TOP 5 Tướng KHẮC CHẾ Fennik Sau Buff | Meta S4 2026 – Tứ Tin Meta #4",
       "title_original": "TOP 5 Tướng KHẮC CHẾ Fennik Sau Buff | Meta S4 2026 – Tứ Tin Meta #4",
@@ -2177,28 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-11-11T13:17:49Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/bkHxg9IZDu4/maxresdefault.jpg"
-    },
-    {
-      "videoId": "ApdfMpAGhi4",
-      "title": "TOP 5 HIGHLIGHTS ĐỈNH CAO NHẤT CHUNG KẾT QUỐC GIA | TOP PLAYS #8",
-      "title_original": "TOP 5 HIGHLIGHTS ĐỈNH CAO NHẤT CHUNG KẾT QUỐC GIA | TOP PLAYS #8",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-11-11T13:00:28Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ApdfMpAGhi4/maxresdefault.jpg"
-    },
-    {
-      "videoId": "73JBBP7742Q",
-      "title": "Chớp Hỏi Chớp Trả Lời - Tập 7 Full | Khách mời: Hiếu Đức, Julius | Team Flash 2026",
-      "title_original": "Chớp Hỏi Chớp Trả Lời - Tập 7 Full | Khách mời: Hiếu Đức, Julius | Team Flash 2026",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-11-11T12:00:07Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/73JBBP7742Q/maxresdefault.jpg"
     }
   ]
 }
