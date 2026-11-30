@@ -375,8 +375,7 @@
       "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/1/1f/Hayate_profile.jpg/revision/latest/scale-to-width-down/500?cb=20200531224525",
       "related_videos": [
-        "NTpll_p6zfU",
-        "txV1D3eHwmw"
+        "NTpll_p6zfU"
       ]
     },
     {
@@ -1162,11 +1161,12 @@
         "Toro"
       ],
       "tier": "A",
-      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 1)",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 2)",
       "hot": false,
-      "hot_count": 1,
+      "hot_count": 2,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/a/ac/Ignis_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125053639",
       "related_videos": [
+        "A9kuQcW6j74",
         "ScUg03op094"
       ]
     },
@@ -1263,8 +1263,7 @@
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/d/d4/Liliana_Default.jpg/revision/latest/scale-to-width-down/500?cb=20180331134150",
       "related_videos": [
         "UBgP1sfFnLM",
-        "0AKMhsTzAns",
-        "8njmGzlihlI"
+        "0AKMhsTzAns"
       ]
     },
     {
@@ -4948,5 +4947,5 @@
       "related_videos": []
     }
   ],
-  "updated_at": "2026-11-30T07:29:16Z"
+  "updated_at": "2026-11-30T21:04:08Z"
 }
