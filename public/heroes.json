@@ -90,14 +90,13 @@
         "Gildur"
       ],
       "tier": "A",
-      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed A-Tier) do ít video mới (Hot Count: 1)",
+      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed A-Tier) do ít video mới (Hot Count: 0)",
       "hot": false,
-      "hot_count": 1,
+      "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/5/5e/Murad_Outlaw.png/revision/latest/scale-to-width-down/500?cb=20180317082415",
       "related_videos": [
         "kSSRRP6oCfU",
-        "oOWQnqdNhyI",
-        "3UqgCw8wUkg"
+        "oOWQnqdNhyI"
       ]
     },
     {
@@ -1740,8 +1739,7 @@
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/f/f9/Arduin_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125053226",
       "related_videos": [
         "c3o3tprdREA",
-        "JW_8wlrwmyc",
-        "-yezaIN5BEY"
+        "JW_8wlrwmyc"
       ]
     },
     {
@@ -3015,9 +3013,7 @@
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/b/ba/Cresht_Default.jpg/revision/latest/scale-to-width-down/500?cb=20180309111454",
-      "related_videos": [
-        "RQlJg4dMgZw"
-      ]
+      "related_videos": []
     },
     {
       "id": "darcy",
@@ -3128,11 +3124,12 @@
       "counters": [],
       "synergies": [],
       "tier": "B",
-      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 0)",
       "hot": false,
-      "hot_count": 1,
-      "thumbnail": "https://img.youtube.com/vi/WpB1KhfWuYQ/maxresdefault.jpg",
+      "hot_count": 2,
+      "thumbnail": "https://img.youtube.com/vi/jIZn2wl83CU/maxresdefault.jpg",
       "related_videos": [
+        "jIZn2wl83CU",
         "WpB1KhfWuYQ"
       ]
     },
@@ -3404,9 +3401,9 @@
       "counters": [],
       "synergies": [],
       "tier": "S",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 5, Score: 4)",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 4, Score: 4)",
       "hot": true,
-      "hot_count": 5,
+      "hot_count": 4,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/5/56/Fennik_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125054758",
       "related_videos": [
         "4JQBHwfJ9CI",
@@ -4621,7 +4618,7 @@
       "counters": [],
       "synergies": [],
       "tier": "B",
-      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier_reason": "Xuất hiện 0 lần trong video/tin tức 14 ngày qua (Score: 0)",
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/3/35/Veera_profile.png/revision/latest/scale-to-width-down/500?cb=20170525133701",
@@ -4951,5 +4948,5 @@
       "related_videos": []
     }
   ],
-  "updated_at": "2026-11-29T23:55:09Z"
+  "updated_at": "2026-11-30T07:29:16Z"
 }
