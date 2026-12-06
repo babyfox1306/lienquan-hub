@@ -3389,9 +3389,9 @@
       "counters": [],
       "synergies": [],
       "tier": "S",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 3)",
+      "tier_reason": "Xuất hiện 6 lần trong video/tin tức 14 ngày qua (Score: 3)",
       "hot": false,
-      "hot_count": 2,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/5/56/Fennik_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125054758",
       "related_videos": [
         "TRzQ8UYjMro",
@@ -4933,5 +4933,5 @@
       "related_videos": []
     }
   ],
-  "updated_at": "2026-12-06T13:08:14Z"
+  "updated_at": "2026-12-06T21:44:38Z"
 }
