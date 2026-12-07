@@ -180,11 +180,12 @@
         "Baldum"
       ],
       "tier": "S",
-      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed S-Tier) do ít video mới (Hot Count: 0)",
+      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed S-Tier) do ít video mới (Hot Count: 1)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/4/40/Violet_Default.jpg/revision/latest/scale-to-width-down/500?cb=20180325101918",
       "related_videos": [
+        "mx6PQhj3JVc",
         "f8U-eIT3Z5Q"
       ]
     },
@@ -273,11 +274,13 @@
         "Tulen"
       ],
       "tier": "A",
-      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed A-Tier) do ít video mới (Hot Count: 0)",
+      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed A-Tier) do ít video mới (Hot Count: 1)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/5/5a/Yena_profile.jpg/revision/latest/scale-to-width-down/500?cb=20200531224619",
-      "related_videos": []
+      "related_videos": [
+        "X47lPmzjYMk"
+      ]
     },
     {
       "id": "marja",
@@ -365,12 +368,13 @@
         "Baldum",
         "Alice"
       ],
-      "tier": "S",
-      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed S-Tier) do ít video mới (Hot Count: 1)",
+      "tier": "B",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 0)",
       "hot": false,
-      "hot_count": 1,
+      "hot_count": 2,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/1/1f/Hayate_profile.jpg/revision/latest/scale-to-width-down/500?cb=20200531224525",
       "related_videos": [
+        "pWzHxAj0jWw",
         "bIbL4tVKgQI",
         "NTpll_p6zfU"
       ]
@@ -1151,9 +1155,9 @@
         "Toro"
       ],
       "tier": "S",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 4, Score: 4)",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 3, Score: 4)",
       "hot": true,
-      "hot_count": 4,
+      "hot_count": 3,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/a/ac/Ignis_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125053639",
       "related_videos": [
         "prS8kp_X67U",
@@ -1347,9 +1351,7 @@
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/0/06/Elsu_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125051727",
-      "related_videos": [
-        "y7RCuoGizg4"
-      ]
+      "related_videos": []
     },
     {
       "id": "valhein",
@@ -1391,17 +1393,17 @@
         "Thane"
       ],
       "tier": "A",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 2)",
-      "hot": false,
-      "hot_count": 2,
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 3, Score: 2)",
+      "hot": true,
+      "hot_count": 3,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/f/f0/Valhein_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260124103241",
       "related_videos": [
+        "X47lPmzjYMk",
         "kgtRXHx7Q9k",
         "P8oYFR0EYYI",
         "uUGcmmK2u7E",
         "f8U-eIT3Z5Q",
-        "e5jwgbTtEXw",
-        "FNCzxdcdGbg"
+        "e5jwgbTtEXw"
       ]
     },
     {
@@ -2881,10 +2883,7 @@
       "related_videos": [
         "dPw3V5UPmvg",
         "m2h0dgkHa18",
-        "rpXw6f35xDU",
-        "a-zQP9tlhew",
-        "j7sDWhjQsko",
-        "AKw8nclCv_0"
+        "rpXw6f35xDU"
       ]
     },
     {
@@ -3111,9 +3110,9 @@
       "counters": [],
       "synergies": [],
       "tier": "B",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 3, Score: 0)",
-      "hot": true,
-      "hot_count": 3,
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 0)",
+      "hot": false,
+      "hot_count": 2,
       "thumbnail": "https://img.youtube.com/vi/VN-k74AHlic/maxresdefault.jpg",
       "related_videos": [
         "VN-k74AHlic",
@@ -3396,8 +3395,7 @@
         "4JQBHwfJ9CI",
         "ZKdQrtu1kVQ",
         "4C-ANvzk0vY",
-        "AUTE3g6KewY",
-        "9FaEc1j95A4"
+        "AUTE3g6KewY"
       ]
     },
     {
@@ -4408,12 +4406,13 @@
       },
       "counters": [],
       "synergies": [],
-      "tier": "B",
-      "tier_reason": "Xuất hiện 2 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier": "A",
+      "tier_reason": "Xuất hiện 3 lần trong video/tin tức 14 ngày qua (Score: 1)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/b/b0/Stuart.webp/revision/latest?cb=20240109043636",
       "related_videos": [
+        "9Lr_DadIzIw",
         "25YLWrks7rM",
         "uQEROI_ozjE"
       ]
@@ -4931,5 +4930,5 @@
       "related_videos": []
     }
   ],
-  "updated_at": "2026-12-07T03:13:22Z"
+  "updated_at": "2026-12-07T14:58:38Z"
 }
