@@ -1,6 +1,50 @@
 {
   "videos": [
     {
+      "videoId": "9-eNwFOcCog",
+      "title": "FULL SENSE VS TENACITY  | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
+      "title_original": "FULL SENSE VS TENACITY  | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-07T01:30:24Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9-eNwFOcCog/maxresdefault.jpg"
+    },
+    {
+      "videoId": "TguYg2JBspI",
+      "title": "SAIGON PHANTOM VS KING OF GAMERS CLUB  | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
+      "title_original": "SAIGON PHANTOM VS KING OF GAMERS CLUB  | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-07T01:00:34Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TguYg2JBspI/maxresdefault.jpg"
+    },
+    {
+      "videoId": "kls8RO4Y_6s",
+      "title": "BANMEI GAMING VS SOLYX ESPORTS  | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
+      "title_original": "BANMEI GAMING VS SOLYX ESPORTS  | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-07T00:30:08Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kls8RO4Y_6s/maxresdefault.jpg"
+    },
+    {
+      "videoId": "B6lYjenwZ3M",
+      "title": "RELOVE DEEP CROSS GAMING VS BOX GAMING  | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
+      "title_original": "RELOVE DEEP CROSS GAMING VS BOX GAMING  | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-07T00:00:11Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/B6lYjenwZ3M/maxresdefault.jpg"
+    },
+    {
       "videoId": "GBg9dsylwT0",
       "title": "🔴 LAI BÂNG REACTION: KỀN KỀN RỈA XÁC.",
       "title_original": "🔴 LAI BÂNG REACTION: KỀN KỀN RỈA XÁC.",
@@ -2155,50 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-11-21T13:15:19Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/AKw8nclCv_0/maxresdefault.jpg"
-    },
-    {
-      "videoId": "x0nVhJ4ush4",
-      "title": "Phim tài liệu kỷ niệm 10 năm Liên Quân Mobile",
-      "title_original": "Phim tài liệu kỷ niệm 10 năm Liên Quân Mobile",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-11-21T13:00:02Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/x0nVhJ4ush4/maxresdefault.jpg"
-    },
-    {
-      "videoId": "QzdNPuHGc88",
-      "title": "LAI BÂNG COSTREAM: HAN vs TP.HCM | CHUNG KẾT TRANH HUY CHƯƠNG VÀNG",
-      "title_original": "LAI BÂNG COSTREAM: HAN vs TP.HCM | CHUNG KẾT TRANH HUY CHƯƠNG VÀNG",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-11-21T12:41:27Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/QzdNPuHGc88/maxresdefault.jpg"
-    },
-    {
-      "videoId": "u8s1odAvjJM",
-      "title": "2026傳說女神盃 | 弘光科大站 準決暨冠軍賽 - 2026/11/21《Garena 傳說對決》",
-      "title_original": "2026傳說女神盃 | 弘光科大站 準決暨冠軍賽 - 2026/11/21《Garena 傳說對決》",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-11-21T11:25:09Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/u8s1odAvjJM/maxresdefault.jpg"
-    },
-    {
-      "videoId": "z9FSCwje-ro",
-      "title": "VUX LEO RANK ĐẠI CAO THỦ VỚI SKIN VALHEIN CHIẾN THẦN ẨM THỰC VÀ ERIN FULL PHÉP CỰC MẠNH",
-      "title_original": "VUX LEO RANK ĐẠI CAO THỦ VỚI SKIN VALHEIN CHIẾN THẦN ẨM THỰC VÀ ERIN FULL PHÉP CỰC MẠNH",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-11-21T09:36:31Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/z9FSCwje-ro/maxresdefault.jpg"
     }
   ]
 }
