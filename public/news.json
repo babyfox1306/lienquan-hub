@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-10T23:57:00.790835",
+  "last_updated": "2026-12-11T14:32:09.242124",
   "total_news": 100,
   "news": [
+    {
+      "id": "a32446ece7e0",
+      "title": "Thông báo gia hạn sự kiện Nữ Hoàng Âm Nhạc",
+      "link": "https://lienquan.garena.vn/thong-bao-gia-han-su-kien-nu-hoang-am-nhac/",
+      "summary": "<p>Thời gian qua, Hội đồng Liên Quân đã nhận được nhiều góp ý từ các Kiện tướng về tiến độ tích lũy Huy Hiệu Âm Nhạc trong sự kiện Nữ Hoàng Âm Nhạc. Do đó, [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/thong-bao-gia-han-su-kien-nu-hoang-am-nhac/\">Thông báo gia hạn sự kiện Nữ Hoàng Âm Nhạc</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/IMG-HOR-1660x1024-118816-seatalk-img-20261123-151526.j1pgxwgt8g.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-11T03:32:09Z",
+      "crawled_at": "2026-12-11T14:31:46.328791",
+      "category": "tướng",
+      "priority": 1
+    },
     {
       "id": "ca2e5cba6fd5",
       "title": "ĐIỀU CHỈNH GIỮA MÙA PB VẾT NỨT THỜI KHÔNG – 10.12.2026",
@@ -1287,19 +1300,6 @@
       "published_at": "2026-05-13T12:01:15Z",
       "crawled_at": "2026-05-15T12:30:01.806296",
       "category": "tin tức",
-      "priority": 1
-    },
-    {
-      "id": "2b3c930cde12",
-      "title": "KHỞI ĐỘNG GIẢI ĐẤU LIÊN CÂU LẠC BỘ MÙA XUÂN 2026 – TỔNG GIẢI THƯỞNG LÊN ĐẾN 30.000.000 VNĐ",
-      "link": "https://lienquan.garena.vn/khoi-dong-giai-dau-lien-cau-lac-bo-mua-xuan-2026-tong-giai-thuong-len-den-30-000-000-vnd/",
-      "summary": "<p>Xin chào các Kiện Tướng, Giải đấu Liên Câu Lạc Bộ Mùa Xuân 2026 đã chính thức khởi động, đánh dấu sự trở lại của sân chơi cộng đồng thường niên dành cho game thủ [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/khoi-dong-giai-dau-lien-cau-lac-bo-mua-xuan-2026-tong-giai-thuong-len-den-30-000-000-vnd/\">KHỞI ĐỘNG GIẢI ĐẤU LIÊN CÂU LẠC BỘ MÙA XUÂN 2026 &#8211; TỔNG GIẢI THƯỞNG LÊN ĐẾN 30.000.000 VNĐ</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
-      "image_url": null,
-      "source": "Liên Quân Mobile Official",
-      "source_url": "https://lienquan.garena.vn/rss",
-      "published_at": "2026-05-13T10:33:53Z",
-      "crawled_at": "2026-05-13T10:47:31.483700",
-      "category": "tướng",
       "priority": 1
     }
   ]
