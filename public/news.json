@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-14T04:19:02.748029",
+  "last_updated": "2026-12-14T22:13:11.885987",
   "total_news": 100,
   "news": [
+    {
+      "id": "5ec6f63deab9",
+      "title": "THÔNG BÁO HOÀN TẤT TRAO THƯỞNG THỬ THÁCH VẼ NÊN KÝ ỨC",
+      "link": "https://lienquan.garena.vn/thong-bao-hoan-tat-trao-thuong-thu-thach-ve-nen-ky-uc/",
+      "summary": "<p>Xin chào các Kiện tướng, Hướng đến cột mốc kỷ niệm 10 năm Liên Quân Mobile, cuộc thi VẼ NÊN KÝ ỨC đã được tổ chức với mong muốn tạo nên một sân chơi sáng [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/thong-bao-hoan-tat-trao-thuong-thu-thach-ve-nen-ky-uc/\">THÔNG BÁO HOÀN TẤT TRAO THƯỞNG THỬ THÁCH VẼ NÊN KÝ ỨC</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/IMG-HOR-0860x0400-109648-untitled-1-1.jpg",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-14T11:25:10Z",
+      "crawled_at": "2026-12-14T22:12:42.809655",
+      "category": "tướng",
+      "priority": 1
+    },
     {
       "id": "a32446ece7e0",
       "title": "Thông báo gia hạn sự kiện Nữ Hoàng Âm Nhạc",
@@ -1287,19 +1300,6 @@
       "published_at": "2026-05-14T05:44:03Z",
       "crawled_at": "2026-05-14T06:04:35.844454",
       "category": "tướng",
-      "priority": 1
-    },
-    {
-      "id": "1bce1cab7b30",
-      "title": "TỔNG KẾT VÒNG CHUNG KẾT ĐẤU TRƯỜNG DANH VỌNG MÙA XUÂN 2026: KỶ NGUYÊN MỚI CỦA NHÀ VÔ ĐỊCH FPT x FLASH",
-      "link": "https://lienquan.garena.vn/tong-ket-vong-chung-ket-dau-truong-danh-vong-mua-xuan-2026-ky-nguyen-moi-cua-nha-vo-dich-fpt-x-flash/",
-      "summary": "<p>Ngày 10/05/2026, hàng ngàn khán giả và cổ động viên yêu thích Liên Quân Mobile đã  có mặt tại Nhà thi đấu đa năng tỉnh Quảng Ninh &#8211; nơi diễn ra Vòng Chung kết Đấu [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/tong-ket-vong-chung-ket-dau-truong-danh-vong-mua-xuan-2026-ky-nguyen-moi-cua-nha-vo-dich-fpt-x-flash/\">TỔNG KẾT VÒNG CHUNG KẾT ĐẤU TRƯỜNG DANH VỌNG MÙA XUÂN 2026: KỶ NGUYÊN MỚI CỦA NHÀ VÔ ĐỊCH FPT x FLASH </a> appeared first on <a href=\"https://lienquan.garena.vn\">L",
-      "image_url": null,
-      "source": "Liên Quân Mobile Official",
-      "source_url": "https://lienquan.garena.vn/rss",
-      "published_at": "2026-05-13T12:01:15Z",
-      "crawled_at": "2026-05-15T12:30:01.806296",
-      "category": "tin tức",
       "priority": 1
     }
   ]
