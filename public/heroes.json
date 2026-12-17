@@ -135,11 +135,12 @@
         "Grakk"
       ],
       "tier": "A",
-      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed A-Tier) do ít video mới (Hot Count: 1)",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 2)",
       "hot": false,
-      "hot_count": 1,
+      "hot_count": 2,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/2/2a/Zata_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20200617141406",
       "related_videos": [
+        "3K8bbwEd9_I",
         "Gb_7ZDCGGsc"
       ]
     },
@@ -1456,13 +1457,11 @@
         "Alice"
       ],
       "tier": "B",
-      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier_reason": "Xuất hiện 0 lần trong video/tin tức 14 ngày qua (Score: 0)",
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/c/c2/Lu_Bu_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125062847",
-      "related_videos": [
-        "JZFaD1AczXA"
-      ]
+      "related_videos": []
     },
     {
       "id": "veres",
@@ -2100,12 +2099,14 @@
         "Thane",
         "Toro"
       ],
-      "tier": "B",
-      "tier_reason": "Xuất hiện 0 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier": "A",
+      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 1)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/3/3d/Mganga_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125084158",
-      "related_videos": []
+      "related_videos": [
+        "3K8bbwEd9_I"
+      ]
     },
     {
       "id": "zephys",
@@ -4920,5 +4921,5 @@
       "related_videos": []
     }
   ],
-  "updated_at": "2026-12-17T14:14:48Z"
+  "updated_at": "2026-12-17T19:40:28Z"
 }
