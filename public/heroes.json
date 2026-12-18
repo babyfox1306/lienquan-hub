@@ -46,8 +46,7 @@
       "related_videos": [
         "SBBAjxt2Q8k",
         "ctYePdsK-AQ",
-        "C2n33GrDn7k",
-        "Z0ANw_PiMG4"
+        "C2n33GrDn7k"
       ]
     },
     {
@@ -1122,13 +1121,11 @@
         "Alice"
       ],
       "tier": "B",
-      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier_reason": "Xuất hiện 0 lần trong video/tin tức 14 ngày qua (Score: 0)",
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/2/2c/Tulen_Splash.jpeg/revision/latest/scale-to-width-down/500?cb=20180102103714",
-      "related_videos": [
-        "onoPBDZgcVQ"
-      ]
+      "related_videos": []
     },
     {
       "id": "ignis",
@@ -4921,5 +4918,5 @@
       "related_videos": []
     }
   ],
-  "updated_at": "2026-12-17T23:30:57Z"
+  "updated_at": "2026-12-18T04:50:32Z"
 }
