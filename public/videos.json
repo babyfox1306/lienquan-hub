@@ -1,6 +1,39 @@
 {
   "videos": [
     {
+      "videoId": "YanTR5qWEio",
+      "title": "CATHAY ONE TEAM VS BURIRAM UNITED ESPORTS | QUARTER FINALS | AIC 2026 (NGÀY 18/12)",
+      "title_original": "CATHAY ONE TEAM VS BURIRAM UNITED ESPORTS | QUARTER FINALS | AIC 2026 (NGÀY 18/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-19T01:00:29Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/YanTR5qWEio/maxresdefault.jpg"
+    },
+    {
+      "videoId": "y5r3tzhKQ_4",
+      "title": "BURIRAM UNITED ESPORTS VS FULL SENSE | QUARTER FINALS | AIC 2026 (NGÀY 18/12)",
+      "title_original": "BURIRAM UNITED ESPORTS VS FULL SENSE | QUARTER FINALS | AIC 2026 (NGÀY 18/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-19T00:30:23Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/y5r3tzhKQ_4/maxresdefault.jpg"
+    },
+    {
+      "videoId": "pYFX7lgrKpY",
+      "title": "FPT POLYTECHNIC VS CATHAY ONE TEAM  | QUARTER FINALS | AIC 2026 (NGÀY 18/12)",
+      "title_original": "FPT POLYTECHNIC VS CATHAY ONE TEAM  | QUARTER FINALS | AIC 2026 (NGÀY 18/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-19T00:00:12Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/pYFX7lgrKpY/maxresdefault.jpg"
+    },
+    {
       "videoId": "DaxqPyoxzbs",
       "title": " LIVE: Mt Ngy Bnh Thng",
       "title_original": " LIVE: Mt Ngy Bnh Thng",
@@ -2166,39 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-06T16:12:56Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/jHbWClxjehY/maxresdefault.jpg"
-    },
-    {
-      "videoId": "2gjyH3GFZkk",
-      "title": "TRỰC TIẾP: BỐC THĂM SWISS STAGE NHÁNH 2-0 1-1 0-2 | BLV NAMSENSEI",
-      "title_original": "TRỰC TIẾP: BỐC THĂM SWISS STAGE NHÁNH 2-0 1-1 0-2 | BLV NAMSENSEI",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-06T15:04:04Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/2gjyH3GFZkk/maxresdefault.jpg"
-    },
-    {
-      "videoId": "tpwDSrIqapo",
-      "title": "🔴 TRỰC TIẾP: BANMEI GAMING vs SOLYX ESPORTS | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
-      "title_original": "🔴 TRỰC TIẾP: BANMEI GAMING vs SOLYX ESPORTS | SWISS STAGE | AIC 2026 (NGÀY 06/12)",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-06T15:03:48Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/tpwDSrIqapo/maxresdefault.jpg"
-    },
-    {
-      "videoId": "vZZAbM_3v64",
-      "title": "TRỰC TIẾP: BỐC THĂM SWISS STAGE NHÁNH 2-0 1-1 0-2 | BLV NAMSENSEI",
-      "title_original": "TRỰC TIẾP: BỐC THĂM SWISS STAGE NHÁNH 2-0 1-1 0-2 | BLV NAMSENSEI",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-06T15:00:54Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/vZZAbM_3v64/maxresdefault.jpg"
     }
   ]
 }
