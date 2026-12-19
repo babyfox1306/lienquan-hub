@@ -4393,14 +4393,12 @@
       },
       "counters": [],
       "synergies": [],
-      "tier": "A",
-      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 1)",
+      "tier": "B",
+      "tier_reason": "Xuất hiện 0 lần trong video/tin tức 14 ngày qua (Score: 0)",
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/b/b0/Stuart.webp/revision/latest?cb=20240109043636",
-      "related_videos": [
-        "9Lr_DadIzIw"
-      ]
+      "related_videos": []
     },
     {
       "id": "tachi",
@@ -4918,5 +4916,5 @@
       "related_videos": []
     }
   ],
-  "updated_at": "2026-12-19T14:00:34Z"
+  "updated_at": "2026-12-19T18:17:08Z"
 }
