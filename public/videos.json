@@ -1,6 +1,94 @@
 {
   "videos": [
     {
+      "videoId": "E7vjZUdfgAw",
+      "title": "VUX HÀNH TRÌNH BUTTERFLY PHƯỢNG CỬU THIÊN TỪ VÀNG LÊN CHIẾN TƯỚNG LIÊN QUÂN MOBILE",
+      "title_original": "VUX HÀNH TRÌNH BUTTERFLY PHƯỢNG CỬU THIÊN TỪ VÀNG LÊN CHIẾN TƯỚNG LIÊN QUÂN MOBILE",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-20T10:33:14Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/E7vjZUdfgAw/maxresdefault.jpg"
+    },
+    {
+      "videoId": "Xh4ubDx2Kk4",
+      "title": "🔴 TRỰC TIẾP: FULL SENSE vs TENACITY | TOP 6 | AIC 2026 (NGÀY 20/12)",
+      "title_original": "🔴 TRỰC TIẾP: FULL SENSE vs TENACITY | TOP 6 | AIC 2026 (NGÀY 20/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-20T04:57:28Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Xh4ubDx2Kk4/maxresdefault.jpg"
+    },
+    {
+      "videoId": "R103f7r33fI",
+      "title": "🔴 TRỰC TIẾP: FULL SENSE vs TENACITY | TOP 6 | AIC 2026 (NGÀY 20/12)",
+      "title_original": "🔴 TRỰC TIẾP: FULL SENSE vs TENACITY | TOP 6 | AIC 2026 (NGÀY 20/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-20T04:56:05Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/R103f7r33fI/maxresdefault.jpg"
+    },
+    {
+      "videoId": "mp-m0NQBCf0",
+      "title": "🔴𝐋𝐈𝐕𝐄 ชิงตั๋ว TOP 4! 🇹🇭 Full Sense 1 🆚 2 Tenacity 🇹🇭 | การแข่งขัน RoV นานาชาติ AIC 2026 รอบ 8 ทีม",
+      "title_original": "🔴𝐋𝐈𝐕𝐄 ชิงตั๋ว TOP 4! 🇹🇭 Full Sense 1 🆚 2 Tenacity 🇹🇭 | การแข่งขัน RoV นานาชาติ AIC 2026 รอบ 8 ทีม",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-20T04:41:59Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mp-m0NQBCf0/maxresdefault.jpg"
+    },
+    {
+      "videoId": "7gO09EiM4hk",
+      "title": "🔴 LIVE:AIC 2026 八強賽D4-2026/12/20《Garena 傳說對決》",
+      "title_original": "🔴 LIVE:AIC 2026 八強賽D4-2026/12/20《Garena 傳說對決》",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-20T04:35:37Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7gO09EiM4hk/maxresdefault.jpg"
+    },
+    {
+      "videoId": "6FPKsiqMuIg",
+      "title": "LILIANA 2 SÁCH THÁNH BÁ KHÍ HƯỚNG DẪN THỦ NHÀ LẬT KÈO | Icyfoxx",
+      "title_original": "LILIANA 2 SÁCH THÁNH BÁ KHÍ HƯỚNG DẪN THỦ NHÀ LẬT KÈO | Icyfoxx",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-20T03:16:42Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6FPKsiqMuIg/maxresdefault.jpg"
+    },
+    {
+      "videoId": "z0sYG9SLxaE",
+      "title": "Liên Quân 9 Chỉnh Sửa Tướng Review Phiên Bản Mới: Nak, Butter, Triệu Vân Thực Tế KO Chém gió | TNG",
+      "title_original": "Liên Quân 9 Chỉnh Sửa Tướng Review Phiên Bản Mới: Nak, Butter, Triệu Vân Thực Tế KO Chém gió | TNG",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-20T03:00:35Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/z0sYG9SLxaE/maxresdefault.jpg"
+    },
+    {
+      "videoId": "umXE7__vw74",
+      "title": "FPT POLYTECHNIC VS FULL SENSE | QUARTER FINALS | AIC 2026 (NGÀY 19/12)",
+      "title_original": "FPT POLYTECHNIC VS FULL SENSE | QUARTER FINALS | AIC 2026 (NGÀY 19/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-20T01:30:15Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/umXE7__vw74/maxresdefault.jpg"
+    },
+    {
       "videoId": "Jc6aUGNdEsA",
       "title": "BOOM ESPORTS VS ANK GAMING | QUARTER FINALS | AIC 2026 (NGÀY 19/12)",
       "title_original": "BOOM ESPORTS VS ANK GAMING | QUARTER FINALS | AIC 2026 (NGÀY 19/12)",
@@ -2111,94 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-08T01:00:29Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/b0tT06IKWu8/maxresdefault.jpg"
-    },
-    {
-      "videoId": "f4CEv4qW-ow",
-      "title": "🔴 LAI BÂNG: 8/12 21:00 vs DK Khi Bo5 ,,,,,",
-      "title_original": "🔴 LAI BÂNG: 8/12 21:00 vs DK Khi Bo5 ,,,,,",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-07T19:14:50Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/f4CEv4qW-ow/maxresdefault.jpg"
-    },
-    {
-      "videoId": "ZO3Uxz9lc7Y",
-      "title": "🔴 LAI BÂNG: 8/12 21:00 vs DK Khi Bo5",
-      "title_original": "🔴 LAI BÂNG: 8/12 21:00 vs DK Khi Bo5",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-07T15:09:41Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ZO3Uxz9lc7Y/maxresdefault.jpg"
-    },
-    {
-      "videoId": "gx-F7zkhMpo",
-      "title": "【選手介紹】破風之刃!盤點 AIC 2026世界賽最具統治力的五位野王!⚡《Garena傳說對決》",
-      "title_original": "【選手介紹】破風之刃!盤點 AIC 2026世界賽最具統治力的五位野王!⚡《Garena傳說對決》",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-07T13:00:21Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/gx-F7zkhMpo/maxresdefault.jpg"
-    },
-    {
-      "videoId": "SWm4tSE3j9I",
-      "title": "CHÍNH THỨC BÀI HÁT CHỦ ĐỀ AIC 2026 - E.P.I.C LIVES ON",
-      "title_original": "CHÍNH THỨC BÀI HÁT CHỦ ĐỀ AIC 2026 - E.P.I.C LIVES ON",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-07T12:30:32Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/SWm4tSE3j9I/maxresdefault.jpg"
-    },
-    {
-      "videoId": "MankdRGL7wk",
-      "title": "【主題曲】 AIC 2026|E.P.I.C LIVES ON 《Garena 傳說對決》",
-      "title_original": "【主題曲】 AIC 2026|E.P.I.C LIVES ON 《Garena 傳說對決》",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-07T12:00:37Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/MankdRGL7wk/maxresdefault.jpg"
-    },
-    {
-      "videoId": "NGcKyWoZo9s",
-      "title": "\"BME KHÔNG PHẢI LÀ ĐỐI THỦ CHÚNG TÔI MUỐN ĐỤNG ĐỘ\" - BOX OPPA | ĐẤU XONG THẤY SAO?",
-      "title_original": "\"BME KHÔNG PHẢI LÀ ĐỐI THỦ CHÚNG TÔI MUỐN ĐỤNG ĐỘ\" - BOX OPPA | ĐẤU XONG THẤY SAO?",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-07T12:00:32Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/NGcKyWoZo9s/maxresdefault.jpg"
-    },
-    {
-      "videoId": "-5u5GS8ApKI",
-      "title": "[Official MV] เพลงใหม่ RoV \"E.P.I.C Lives On\" ประกอบการแข่งขัน RoV นานาชาติ AIC 2026",
-      "title_original": "[Official MV] เพลงใหม่ RoV \"E.P.I.C Lives On\" ประกอบการแข่งขัน RoV นานาชาติ AIC 2026",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-07T11:55:06Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/-5u5GS8ApKI/maxresdefault.jpg"
-    },
-    {
-      "videoId": "cWXnsQKOKFk",
-      "title": "TEAM HẾT THỜI ĐẠI CHIẾN FPT FLASH",
-      "title_original": "TEAM HẾT THỜI ĐẠI CHIẾN FPT FLASH",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-07T11:16:04Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/cWXnsQKOKFk/maxresdefault.jpg"
     }
   ]
 }
