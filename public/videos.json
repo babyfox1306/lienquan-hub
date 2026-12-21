@@ -1,6 +1,28 @@
 {
   "videos": [
     {
+      "videoId": "XHksF4pg354",
+      "title": "FULL SENSE VS TENACITY | QUARTER FINALS | AIC 2026 (NGÀY 20/12)",
+      "title_original": "FULL SENSE VS TENACITY | QUARTER FINALS | AIC 2026 (NGÀY 20/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-21T00:30:33Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XHksF4pg354/maxresdefault.jpg"
+    },
+    {
+      "videoId": "NbIhZyP6z1M",
+      "title": "BOOM ESPORTS VS BURIRAM UNITED ESPORTS | QUARTER FINALS | AIC 2026 (NGÀY 20/12)",
+      "title_original": "BOOM ESPORTS VS BURIRAM UNITED ESPORTS | QUARTER FINALS | AIC 2026 (NGÀY 20/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-21T00:00:03Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NbIhZyP6z1M/maxresdefault.jpg"
+    },
+    {
       "videoId": "mp-m0NQBCf0",
       "title": "🔴𝐋𝐈𝐕𝐄 การแข่งขัน RoV นานาชาติ AIC 2026 | รอบ 8 ทีมสุดท้าย (Quarter Finals) วันที่ 4",
       "title_original": "🔴𝐋𝐈𝐕𝐄 การแข่งขัน RoV นานาชาติ AIC 2026 | รอบ 8 ทีมสุดท้าย (Quarter Finals) วันที่ 4",
@@ -2177,28 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-08T06:00:21Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/vrNYabNWBbY/maxresdefault.jpg"
-    },
-    {
-      "videoId": "9tNvUvHfBis",
-      "title": "TOP 5 Tướng Khắc Chế Lorion, Kèo Meta S4 2026, TNG",
-      "title_original": "TOP 5 Tướng Khắc Chế Lorion, Kèo Meta S4 2026, TNG",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-08T03:35:16Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/9tNvUvHfBis/maxresdefault.jpg"
-    },
-    {
-      "videoId": "b0tT06IKWu8",
-      "title": "Xem Lại Video Thấy Có Lỗi Với Bạn Rừng Bên Kia Quá",
-      "title_original": "Xem Lại Video Thấy Có Lỗi Với Bạn Rừng Bên Kia Quá",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-08T01:00:29Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/b0tT06IKWu8/maxresdefault.jpg"
     }
   ]
 }
