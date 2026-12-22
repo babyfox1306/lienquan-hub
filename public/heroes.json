@@ -1870,11 +1870,13 @@
         "Liliana"
       ],
       "tier": "S",
-      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed S-Tier) do ít video mới (Hot Count: 0)",
+      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed S-Tier) do ít video mới (Hot Count: 1)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/3/36/Taara_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20231220020807",
-      "related_videos": []
+      "related_videos": [
+        "xmi6ZY1cgOg"
+      ]
     },
     {
       "id": "qi",
@@ -4920,5 +4922,5 @@
       "related_videos": []
     }
   ],
-  "updated_at": "2026-12-22T01:16:54Z"
+  "updated_at": "2026-12-22T08:41:19Z"
 }
