@@ -132,12 +132,13 @@
         "Krixi",
         "Grakk"
       ],
-      "tier": "A",
-      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed A-Tier) do ít video mới (Hot Count: 1)",
+      "tier": "S",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 3)",
       "hot": false,
-      "hot_count": 1,
+      "hot_count": 2,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/2/2a/Zata_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20200617141406",
       "related_videos": [
+        "YrYhCVLVICk",
         "3K8bbwEd9_I",
         "Gb_7ZDCGGsc"
       ]
@@ -4746,7 +4747,7 @@
       "tier": "S",
       "tier_reason": "Xuất hiện 3 lần trong video/tin tức 14 ngày qua (Score: 3)",
       "hot": false,
-      "hot_count": 1,
+      "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/3/34/Yan_Splash_Art.jpeg/revision/latest/scale-to-width-down/500?cb=20220507030356",
       "related_videos": [
         "_jgzh98Yx3E",
@@ -4915,5 +4916,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-23T09:45:55Z"
+  "updated_at": "2026-12-23T17:09:38Z"
 }
