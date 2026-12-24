@@ -187,6 +187,7 @@
       "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/4/40/Violet_Default.jpg/revision/latest/scale-to-width-down/500?cb=20180325101918",
       "related_videos": [
+        "DtvkyHoFskw",
         "IOQEAAnPAv0"
       ]
     },
@@ -695,11 +696,12 @@
         "Natalya"
       ],
       "tier": "A",
-      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 1)",
+      "tier_reason": "Xuất hiện 2 lần trong video/tin tức 14 ngày qua (Score: 1)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/e/eb/Grakk_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125085118",
       "related_videos": [
+        "uuOjC2-QOTQ",
         "usKvxunqunI"
       ]
     },
@@ -788,12 +790,13 @@
         "Violet",
         "Krixi"
       ],
-      "tier": "A",
-      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed A-Tier) do ít video mới (Hot Count: 1)",
+      "tier": "B",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 0)",
       "hot": false,
-      "hot_count": 1,
+      "hot_count": 2,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/7/7c/Toro_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125082122",
       "related_videos": [
+        "Lhxz685Tq08",
         "BOfOomYyIzU",
         "rT7oictPYMw"
       ]
@@ -1257,18 +1260,17 @@
         "Thane",
         "Nakroth"
       ],
-      "tier": "S",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 3, Score: 3)",
-      "hot": true,
-      "hot_count": 3,
+      "tier": "A",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 2)",
+      "hot": false,
+      "hot_count": 2,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/d/d4/Liliana_Default.jpg/revision/latest/scale-to-width-down/500?cb=20180331134150",
       "related_videos": [
         "6FPKsiqMuIg",
         "QR-c0iLNWME",
         "jdFm_SwRgd8",
         "zOCQZ8VjDcE",
-        "pXIbm-UMPHM",
-        "-TllNjYVj3w"
+        "pXIbm-UMPHM"
       ]
     },
     {
@@ -4150,7 +4152,7 @@
       "counters": [],
       "synergies": [],
       "tier": "B",
-      "tier_reason": "Xuất hiện 6 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier_reason": "Xuất hiện 5 lần trong video/tin tức 14 ngày qua (Score: 0)",
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/c/c8/Roxie_avatar.jpg/revision/latest/scale-to-width-down/500?cb=20250112095728",
@@ -4159,8 +4161,7 @@
         "_cVCK8FMjwk",
         "vil407jMAUk",
         "DryRMD8db8s",
-        "Zb_OZ_4zc_Q",
-        "85gsStWDq6Q"
+        "Zb_OZ_4zc_Q"
       ]
     },
     {
@@ -4916,5 +4917,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T03:06:23Z"
+  "updated_at": "2026-12-24T11:19:13Z"
 }
