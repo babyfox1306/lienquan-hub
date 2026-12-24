@@ -2148,11 +2148,12 @@
         "Krixi"
       ],
       "tier": "A",
-      "tier_reason": "Xuất hiện 2 lần trong video/tin tức 14 ngày qua (Score: 1)",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 1)",
       "hot": false,
-      "hot_count": 1,
+      "hot_count": 2,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/6/60/Zephys_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125082336",
       "related_videos": [
+        "niJbglg9NUo",
         "Z_9_BRuqPIU",
         "YlBKUnyr380"
       ]
@@ -4919,5 +4920,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T18:34:13Z"
+  "updated_at": "2026-12-24T23:25:49Z"
 }

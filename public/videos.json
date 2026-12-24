@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "videoId": "niJbglg9NUo",
+      "title": "เริ่มแล้ว❗เข้าเกมกดส่งของขวัญ รับสกิน Zephys",
+      "title_original": "เริ่มแล้ว❗เข้าเกมกดส่งของขวัญ รับสกิน Zephys",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-24T23:00:07Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/niJbglg9NUo/maxresdefault.jpg"
+    },
+    {
       "videoId": "JgRa7_GOiAA",
       "title": "MÙA NOEL KHÔNG LẠNH",
       "title_original": "MÙA NOEL KHÔNG LẠNH",
@@ -2188,17 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-11T05:41:28Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/Q3Ooiu4gn5k/maxresdefault.jpg"
-    },
-    {
-      "videoId": "HlPU9XaL_cw",
-      "title": "【傳說對決十週年】傳說十週年全紀錄《Garena 傳說對決》",
-      "title_original": "【傳說對決十週年】傳說十週年全紀錄《Garena 傳說對決》",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-11T04:30:23Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/HlPU9XaL_cw/maxresdefault.jpg"
     }
   ]
 }
