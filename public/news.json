@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-25T05:27:07.728172",
+  "last_updated": "2026-12-25T13:28:09.301265",
   "total_news": 100,
   "news": [
+    {
+      "id": "dd40c3856fe8",
+      "title": "Tổng hợp sự kiện Sanrio characters",
+      "link": "https://lienquan.garena.vn/tong-hop-su-kien-sanrio-characters/",
+      "summary": "<p>Đăng ký trước nhận quà! Tặng miễn phí Vé Quay Sanrio characters để có cơ hội sở hữu trang phục hợp tác đặc biệt Sanrio characters Thời gian sự kiện: 25/12/2026 &#8211; 05/01/2027 Lối vào [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/tong-hop-su-kien-sanrio-characters/\">Tổng hợp sự kiện Sanrio characters</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/SeaTalk_IMG_20261225_152757.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-25T08:39:44Z",
+      "crawled_at": "2026-12-25T13:27:36.460731",
+      "category": "skin",
+      "priority": 1
+    },
     {
       "id": "5becb40702f2",
       "title": "Thông báo bảo trì tính năng đăng nhập bằng Facebook trên napthe.vn",
@@ -1286,19 +1299,6 @@
       "source_url": "https://lienquan.garena.vn/rss",
       "published_at": "2026-05-28T11:07:10Z",
       "crawled_at": "2026-05-28T12:07:27.006108",
-      "category": "tướng",
-      "priority": 1
-    },
-    {
-      "id": "7fc18a8113c0",
-      "title": "RA MẮT SIÊU SAO LIÊN QUÂN 2026 – CHƯƠNG TRÌNH CREATOR CẤP CAO MỚI",
-      "link": "https://lienquan.garena.vn/ra-mat-sieu-sao-lien-quan-2026-chuong-trinh-creator-cap-cao-moi/",
-      "summary": "<p>Xin chào các Kiện tướng, Nhằm đồng hành cùng những Nhà Sáng tạo nội dung xuất sắc, có sức ảnh hưởng nổi bật trong cộng đồng và niềm đam mê mạnh mẽ với Liên Quân [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/ra-mat-sieu-sao-lien-quan-2026-chuong-trinh-creator-cap-cao-moi/\">RA MẮT SIÊU SAO LIÊN QUÂN 2026 &#8211; CHƯƠNG TRÌNH CREATOR CẤP CAO MỚI</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
-      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/05/sslq.png",
-      "source": "Liên Quân Mobile Official",
-      "source_url": "https://lienquan.garena.vn/rss",
-      "published_at": "2026-05-27T10:14:40Z",
-      "crawled_at": "2026-05-27T10:21:14.620080",
       "category": "tướng",
       "priority": 1
     }
