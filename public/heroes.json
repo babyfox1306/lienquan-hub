@@ -1359,13 +1359,12 @@
         "Mina"
       ],
       "tier": "A",
-      "tier_reason": "Xuất hiện 2 lần trong video/tin tức 14 ngày qua (Score: 1)",
+      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 1)",
       "hot": false,
       "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/0/06/Elsu_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125051727",
       "related_videos": [
-        "5i6lJc2nnS4",
-        "0ZailXeld-0"
+        "5i6lJc2nnS4"
       ]
     },
     {
@@ -2153,8 +2152,7 @@
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/6/60/Zephys_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125082336",
       "related_videos": [
         "niJbglg9NUo",
-        "Z_9_BRuqPIU",
-        "YlBKUnyr380"
+        "Z_9_BRuqPIU"
       ]
     },
     {
@@ -4153,7 +4151,7 @@
       "counters": [],
       "synergies": [],
       "tier": "B",
-      "tier_reason": "Xuất hiện 5 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier_reason": "Xuất hiện 4 lần trong video/tin tức 14 ngày qua (Score: 0)",
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/c/c8/Roxie_avatar.jpg/revision/latest/scale-to-width-down/500?cb=20250112095728",
@@ -4161,8 +4159,7 @@
         "P6rKCZZmgwE",
         "_cVCK8FMjwk",
         "vil407jMAUk",
-        "DryRMD8db8s",
-        "Zb_OZ_4zc_Q"
+        "DryRMD8db8s"
       ]
     },
     {
@@ -4920,5 +4917,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-25T23:51:29Z"
+  "updated_at": "2026-12-26T05:24:00Z"
 }

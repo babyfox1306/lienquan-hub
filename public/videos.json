@@ -1,6 +1,61 @@
 {
   "videos": [
     {
+      "videoId": "VhW_eFKwawg",
+      "title": "🔴 TRỰC TIẾP: ANK GAMING vs FPT POLYTECHNIC | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "title_original": "🔴 TRỰC TIẾP: ANK GAMING vs FPT POLYTECHNIC | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T03:43:08Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VhW_eFKwawg/maxresdefault.jpg"
+    },
+    {
+      "videoId": "McoxmtWCFnU",
+      "title": "🔴 TRỰC TIẾP: ANK GAMING vs FPT POLYTECHNIC | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "title_original": "🔴 TRỰC TIẾP: ANK GAMING vs FPT POLYTECHNIC | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T03:40:56Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/McoxmtWCFnU/maxresdefault.jpg"
+    },
+    {
+      "videoId": "BQ0kuQIxbKc",
+      "title": "Top 5 Tướng Xổng Là Pick AIC 2026 — Tỷ Lệ Ban/Pick Đứng Đầu! | TNG",
+      "title_original": "Top 5 Tướng Xổng Là Pick AIC 2026 — Tỷ Lệ Ban/Pick Đứng Đầu! | TNG",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T03:14:11Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BQ0kuQIxbKc/maxresdefault.jpg"
+    },
+    {
+      "videoId": "a78GFxRZ2ZQ",
+      "title": "TOÀN AOG ĐỒNG LÒNG TIN TƯỞNG & CỔ VŨ CHO FPL TẠI CHUNG KẾT AIC 2026!",
+      "title_original": "TOÀN AOG ĐỒNG LÒNG TIN TƯỞNG & CỔ VŨ CHO FPL TẠI CHUNG KẾT AIC 2026!",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T03:00:18Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/a78GFxRZ2ZQ/maxresdefault.jpg"
+    },
+    {
+      "videoId": "KC0iTqfQUn4",
+      "title": "🔴𝐋𝐈𝐕𝐄 งานออฟไลน์ RoV นานาชาติ AIC 2026🏆 รอบ 4 ทีมสุดท้าย @IMPACT Arena เมืองทองธานี",
+      "title_original": "🔴𝐋𝐈𝐕𝐄 งานออฟไลน์ RoV นานาชาติ AIC 2026🏆 รอบ 4 ทีมสุดท้าย @IMPACT Arena เมืองทองธานี",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T02:33:49Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/KC0iTqfQUn4/maxresdefault.jpg"
+    },
+    {
       "videoId": "z-7lI26epOw",
       "title": "เล่นยังไงให้เข้า 4 ทีมสุดท้าย!? Qzadd เปิดตำราแผนเด็ดของเหล่าทีมลุ้นแชมป์ RoV นานาชาติ AIC 2026🏆",
       "title_original": "เล่นยังไงให้เข้า 4 ทีมสุดท้าย!? Qzadd เปิดตำราแผนเด็ดของเหล่าทีมลุ้นแชมป์ RoV นานาชาติ AIC 2026🏆",
@@ -46,8 +101,8 @@
     },
     {
       "videoId": "5YsOMzCUu7k",
-      "title": "🔴 LAI BÂNG COSTREAM: FPL vs FS | QUARTER FINAL | AIC 2026 | CỔ VŨ ĐỘI TUYỂN AOG",
-      "title_original": "🔴 LAI BÂNG COSTREAM: FPL vs FS | QUARTER FINAL | AIC 2026 | CỔ VŨ ĐỘI TUYỂN AOG",
+      "title": "🔴 COSTREAM: FPT POLYTECHNIC vs ANK GAMING | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "title_original": "🔴 COSTREAM: FPT POLYTECHNIC vs ANK GAMING | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
       "translated": false,
       "country": "VN",
       "lang_original": "vi",
@@ -321,8 +376,8 @@
     },
     {
       "videoId": "3S6Y04V5Ic8",
-      "title": "AIC 2026 四強賽-2026/12/26《Garena 傳說對決》",
-      "title_original": "AIC 2026 四強賽-2026/12/26《Garena 傳說對決》",
+      "title": "🔴 LIVE:AIC 2026 四強賽-2026/12/26《Garena 傳說對決》",
+      "title_original": "🔴 LIVE:AIC 2026 四強賽-2026/12/26《Garena 傳說對決》",
       "translated": false,
       "country": "VN",
       "lang_original": "vi",
@@ -2144,61 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-12T06:00:11Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/Nbno7V6Mq4Y/maxresdefault.jpg"
-    },
-    {
-      "videoId": "EhzCi_QLWs0",
-      "title": "\"THUA FW HÔM TRƯỚC CHỈ LÀ TAI NẠN, BME MỚI CHÍNH LÀ SÓI THỰC SỰ\" - BME DUCTIEP | ĐẤU XONG THẤY SAO?",
-      "title_original": "\"THUA FW HÔM TRƯỚC CHỈ LÀ TAI NẠN, BME MỚI CHÍNH LÀ SÓI THỰC SỰ\" - BME DUCTIEP | ĐẤU XONG THẤY SAO?",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-12T05:32:35Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/EhzCi_QLWs0/maxresdefault.jpg"
-    },
-    {
-      "videoId": "Ccp4xpf-xQY",
-      "title": "KHOẢNH KHẮC KINH ĐIỂN: Megakill của thần rừng Lai Bâng!",
-      "title_original": "KHOẢNH KHẮC KINH ĐIỂN: Megakill của thần rừng Lai Bâng!",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-12T05:00:21Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Ccp4xpf-xQY/maxresdefault.jpg"
-    },
-    {
-      "videoId": "YlBKUnyr380",
-      "title": "Zephys Nhy Ulti B KH Nh Ny Th G Chill Ni",
-      "title_original": "Zephys Nhy Ulti B KH Nh Ny Th G Chill Ni",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-12T04:25:23Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/YlBKUnyr380/maxresdefault.jpg"
-    },
-    {
-      "videoId": "Zb_OZ_4zc_Q",
-      "title": "วิธีเก็บ 'โทเคนเกล็ดหิมะ' แลกสกินใหม่ Roxie และอีกเพียบ!",
-      "title_original": "วิธีเก็บ 'โทเคนเกล็ดหิมะ' แลกสกินใหม่ Roxie และอีกเพียบ!",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-12T04:00:06Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Zb_OZ_4zc_Q/maxresdefault.jpg"
-    },
-    {
-      "videoId": "0ZailXeld-0",
-      "title": "Liên Quân 7 Chỉnh Sửa Tướng PHIÊN BẢN MỚI: Billow, Tamyn, Elsu... Chuẩn Bị Bigupdate S1 2027 | TNG",
-      "title_original": "Liên Quân 7 Chỉnh Sửa Tướng PHIÊN BẢN MỚI: Billow, Tamyn, Elsu... Chuẩn Bị Bigupdate S1 2027 | TNG",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-12T03:25:42Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/0ZailXeld-0/maxresdefault.jpg"
     }
   ]
 }
