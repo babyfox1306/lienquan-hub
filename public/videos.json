@@ -1,6 +1,61 @@
 {
   "videos": [
     {
+      "videoId": "GgV1LvCkfKc",
+      "title": "AIC 2026 準決暨冠軍賽-2026/12/27《Garena 傳說對決》",
+      "title_original": "AIC 2026 準決暨冠軍賽-2026/12/27《Garena 傳說對決》",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T15:55:24Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/GgV1LvCkfKc/maxresdefault.jpg"
+    },
+    {
+      "videoId": "3S6Y04V5Ic8",
+      "title": "AIC 2026 四強賽-2026/12/26《Garena 傳說對決》",
+      "title_original": "AIC 2026 四強賽-2026/12/26《Garena 傳說對決》",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T15:49:28Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/3S6Y04V5Ic8/maxresdefault.jpg"
+    },
+    {
+      "videoId": "VhW_eFKwawg",
+      "title": "ANK vs FPL | TEN vs BRU | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "title_original": "ANK vs FPL | TEN vs BRU | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T15:35:48Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VhW_eFKwawg/maxresdefault.jpg"
+    },
+    {
+      "videoId": "McoxmtWCFnU",
+      "title": "🔴 TRỰC TIẾP: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "title_original": "🔴 TRỰC TIẾP: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T15:33:22Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/McoxmtWCFnU/maxresdefault.jpg"
+    },
+    {
+      "videoId": "KC0iTqfQUn4",
+      "title": "งานออฟไลน์ RoV นานาชาติ AIC 2026 รอบ 4 ทีมสุดท้าย @IMPACT Arena เมืองทองธานี",
+      "title_original": "งานออฟไลน์ RoV นานาชาติ AIC 2026 รอบ 4 ทีมสุดท้าย @IMPACT Arena เมืองทองธานี",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-26T15:29:02Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/KC0iTqfQUn4/maxresdefault.jpg"
+    },
+    {
       "videoId": "HC6Q-l10rIk",
       "title": "🔴 COSTREAM: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
       "title_original": "🔴 COSTREAM: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
@@ -8,7 +63,7 @@
       "country": "VN",
       "lang_original": "vi",
       "source": "youtube",
-      "publishedAt": "2026-12-26T11:32:26Z",
+      "publishedAt": "2026-12-26T14:54:05Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/HC6Q-l10rIk/maxresdefault.jpg"
     },
     {
@@ -35,8 +90,8 @@
     },
     {
       "videoId": "IBDKT2d5oB8",
-      "title": "SKIN Spotlight | Cloud Paradise Violet!",
-      "title_original": "SKIN Spotlight | Cloud Paradise Violet!",
+      "title": "SKIN Spotlight | Cloud Paradise Violet",
+      "title_original": "SKIN Spotlight | Cloud Paradise Violet",
       "translated": false,
       "country": "VN",
       "lang_original": "vi",
@@ -122,28 +177,6 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/VT26rhQZEig/maxresdefault.jpg"
     },
     {
-      "videoId": "VhW_eFKwawg",
-      "title": "🔴 TRỰC TIẾP: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
-      "title_original": "🔴 TRỰC TIẾP: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-26T03:43:08Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/VhW_eFKwawg/maxresdefault.jpg"
-    },
-    {
-      "videoId": "McoxmtWCFnU",
-      "title": "🔴 TRỰC TIẾP: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
-      "title_original": "🔴 TRỰC TIẾP: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-26T03:40:56Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/McoxmtWCFnU/maxresdefault.jpg"
-    },
-    {
       "videoId": "BQ0kuQIxbKc",
       "title": "Top 5 Tướng Xổng Là Pick AIC 2026 — Tỷ Lệ Ban/Pick Đứng Đầu! | TNG",
       "title_original": "Top 5 Tướng Xổng Là Pick AIC 2026 — Tỷ Lệ Ban/Pick Đứng Đầu! | TNG",
@@ -164,17 +197,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-26T03:00:18Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/a78GFxRZ2ZQ/maxresdefault.jpg"
-    },
-    {
-      "videoId": "KC0iTqfQUn4",
-      "title": "🔴𝐋𝐈𝐕𝐄 ชิงตั๋ว TOP3! Buriram United 1 🆚 1 Tenacity | งานออฟไลน์ RoV นานาชาติ AIC 2026 @IMPACT Arena",
-      "title_original": "🔴𝐋𝐈𝐕𝐄 ชิงตั๋ว TOP3! Buriram United 1 🆚 1 Tenacity | งานออฟไลน์ RoV นานาชาติ AIC 2026 @IMPACT Arena",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-26T02:33:49Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/KC0iTqfQUn4/maxresdefault.jpg"
     },
     {
       "videoId": "z-7lI26epOw",
@@ -472,17 +494,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-24T04:30:13Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/DtvkyHoFskw/maxresdefault.jpg"
-    },
-    {
-      "videoId": "3S6Y04V5Ic8",
-      "title": "🔴 LIVE:BRU 🆚 TEN|AIC 2026 四強賽-2026/12/26《Garena 傳說對決》",
-      "title_original": "🔴 LIVE:BRU 🆚 TEN|AIC 2026 四強賽-2026/12/26《Garena 傳說對決》",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-24T04:25:10Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3S6Y04V5Ic8/maxresdefault.jpg"
     },
     {
       "videoId": "H_vA_SWQZwk",
@@ -2188,17 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-12T14:57:22Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/jCKfMtdEvik/maxresdefault.jpg"
-    },
-    {
-      "videoId": "dHpEnt6btUQ",
-      "title": "AIC 2026 瑞士輪W2D4-2026/12/12《Garena 傳說對決》",
-      "title_original": "AIC 2026 瑞士輪W2D4-2026/12/12《Garena 傳說對決》",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-12T14:53:08Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/dHpEnt6btUQ/maxresdefault.jpg"
     }
   ]
 }
