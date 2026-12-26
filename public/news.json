@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-26T05:24:00.488257",
+  "last_updated": "2026-12-26T12:46:10.576357",
   "total_news": 100,
   "news": [
+    {
+      "id": "c6b65384f2ca",
+      "title": "Garena công bố lộ trình thể thao điện tử Liên Quân Mobile năm 2027, tâm điểm là giải đấu AoV Champions League mới cùng các cơ hội thi đấu quốc tế được mở rộng",
+      "link": "https://lienquan.garena.vn/lo-trinh-the-thao-dien-tu-lien-quan-mobile-nam-2027/",
+      "summary": "<p>Việt Nam, 26 tháng 12 năm 2026 — Hôm nay, Garena chính thức công bố lộ trình thể thao điện tử năm 2027 của Liên Quân Mobile ngay trong ngày khai mạc Vòng Chung kết [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/lo-trinh-the-thao-dien-tu-lien-quan-mobile-nam-2027/\">Garena công bố lộ trình thể thao điện tử Liên Quân Mobile năm 2027, tâm điểm là giải đấu AoV Champions League mới cùng các cơ hội thi đấu quốc tế được mở rộng</a> appeared first on <a href=\"https://lienquan.garena.vn\"",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/SeaTalk_IMG_20261225_210324.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-26T06:00:03Z",
+      "crawled_at": "2026-12-26T12:45:40.814689",
+      "category": "esports",
+      "priority": 1
+    },
     {
       "id": "dd40c3856fe8",
       "title": "Tổng hợp sự kiện Sanrio characters",
@@ -1286,19 +1299,6 @@
       "source_url": "https://lienquan.garena.vn/rss",
       "published_at": "2026-06-02T09:53:11Z",
       "crawled_at": "2026-06-02T11:25:03.288909",
-      "category": "tướng",
-      "priority": 1
-    },
-    {
-      "id": "98b59f7d680c",
-      "title": "MỞ BÁN SỔ SỨ MỆNH 90",
-      "link": "https://lienquan.garena.vn/mo-ban-so-su-menh-90/",
-      "summary": "<p>Xin chào các Kiện Tướng, Chào mừng đến với Sổ Sứ Mệnh mùa 90 &#8211; Khúc Nhạc Biển Mây SỔ SỨ MỆNH MÙA 90 Các Kiện Tướng có hai lựa chọn tham gia Sổ Sứ [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/mo-ban-so-su-menh-90/\">MỞ BÁN SỔ SỨ MỆNH 90</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
-      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/05/d488ff12-fed5-4f0b-bae7-6aa062ee4b86.jpg",
-      "source": "Liên Quân Mobile Official",
-      "source_url": "https://lienquan.garena.vn/rss",
-      "published_at": "2026-05-28T11:07:10Z",
-      "crawled_at": "2026-05-28T12:07:27.006108",
       "category": "tướng",
       "priority": 1
     }
