@@ -696,14 +696,13 @@
         "Laville",
         "Natalya"
       ],
-      "tier": "A",
-      "tier_reason": "Xuất hiện 2 lần trong video/tin tức 14 ngày qua (Score: 1)",
+      "tier": "B",
+      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 0)",
       "hot": false,
       "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/e/eb/Grakk_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125085118",
       "related_videos": [
-        "uuOjC2-QOTQ",
-        "usKvxunqunI"
+        "uuOjC2-QOTQ"
       ]
     },
     {
@@ -1269,12 +1268,12 @@
       "hot_count": 2,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/d/d4/Liliana_Default.jpg/revision/latest/scale-to-width-down/500?cb=20180331134150",
       "related_videos": [
+        "C8TyFTGNT-k",
         "i05M16pYHgk",
         "6FPKsiqMuIg",
         "QR-c0iLNWME",
         "jdFm_SwRgd8",
-        "zOCQZ8VjDcE",
-        "pXIbm-UMPHM"
+        "zOCQZ8VjDcE"
       ]
     },
     {
@@ -2915,12 +2914,14 @@
       },
       "counters": [],
       "synergies": [],
-      "tier": "B",
-      "tier_reason": "Xuất hiện 0 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier": "A",
+      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 1)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/d/d3/Capheny_profile.jpg/revision/latest/scale-to-width-down/500?cb=20200531224240",
-      "related_videos": []
+      "related_videos": [
+        "i7GJd2wXsWQ"
+      ]
     },
     {
       "id": "charlotte",
@@ -4866,9 +4867,9 @@
       "counters": [],
       "synergies": [],
       "tier": "A",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 1)",
+      "tier_reason": "Xuất hiện 2 lần trong video/tin tức 14 ngày qua (Score: 1)",
       "hot": false,
-      "hot_count": 2,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/7/75/Zanis_profile.png/revision/latest/scale-to-width-down/500?cb=20170525133445",
       "related_videos": [
         "maOqe1cjedg",
@@ -4918,5 +4919,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-27T01:20:14Z"
+  "updated_at": "2026-12-27T08:33:34Z"
 }
