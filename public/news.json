@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-28T00:50:41.370390",
+  "last_updated": "2026-12-28T07:56:28.972663",
   "total_news": 100,
   "news": [
+    {
+      "id": "09247990d0c4",
+      "title": "Nạp Quân Huy chào năm mới 2027!",
+      "link": "https://lienquan.garena.vn/nap-quan-huy-chao-nam-moi-2027/",
+      "summary": "<p>Thời gian diễn ra Sự kiện diễn ra từ 00:00:00 ngày 01/01/2027 đến 23:59:59 ngày 07/01/2027. &#160; Nội dung sự kiện &#38; Phần thưởng Trong thời gian sự kiện, khi nạp tích lũy Quân Huy đạt [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/nap-quan-huy-chao-nam-moi-2027/\">Nạp Quân Huy chào năm mới 2027!</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/cl51451_v1_1.png",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-28T04:02:44Z",
+      "crawled_at": "2026-12-28T07:55:55.458360",
+      "category": "tin tức",
+      "priority": 1
+    },
     {
       "id": "c6b65384f2ca",
       "title": "Garena công bố lộ trình thể thao điện tử Liên Quân Mobile năm 2027, tâm điểm là giải đấu AoV Champions League mới cùng các cơ hội thi đấu quốc tế được mở rộng",
@@ -1286,19 +1299,6 @@
       "source_url": "https://lienquan.garena.vn/rss",
       "published_at": "2026-06-03T04:22:23Z",
       "crawled_at": "2026-06-03T05:33:27.456151",
-      "category": "tướng",
-      "priority": 1
-    },
-    {
-      "id": "c697e462e3bd",
-      "title": "⭐ CÔNG BỐ SIÊU SAO TOÀN NĂNG 6.0 – ĐẤU TRƯỜNG DÀNH RIÊNG CHO CREATOR SIÊU SAO LIÊN QUÂN ⭐",
-      "link": "https://lienquan.garena.vn/cong-bo-sieu-sao-toan-nang-6/",
-      "summary": "<p>Xin chào các Kiện Tướng, Sau hành trình ấn tượng qua 5 mùa, Siêu Sao Toàn Năng đã trở lại với mùa thứ 6 bùng nổ hơn bao giờ hết, quy tụ 90 Content Creators [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/cong-bo-sieu-sao-toan-nang-6/\">⭐ CÔNG BỐ SIÊU SAO TOÀN NĂNG 6.0 – ĐẤU TRƯỜNG DÀNH RIÊNG CHO CREATOR SIÊU SAO LIÊN QUÂN ⭐</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
-      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/06/IMG-HOR-1920x1080-087642-2-1.jpg",
-      "source": "Liên Quân Mobile Official",
-      "source_url": "https://lienquan.garena.vn/rss",
-      "published_at": "2026-06-02T09:53:11Z",
-      "crawled_at": "2026-06-02T11:25:03.288909",
       "category": "tướng",
       "priority": 1
     }

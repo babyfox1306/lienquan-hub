@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "videoId": "HhgvfBSJo-E",
+      "title": "HÀO QUANG SÂN KHẤU THUỘC VỀ MC PHƯƠNG THẢO CỦA AOG!!!!",
+      "title_original": "HÀO QUANG SÂN KHẤU THUỘC VỀ MC PHƯƠNG THẢO CỦA AOG!!!!",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-28T06:00:35Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HhgvfBSJo-E/maxresdefault.jpg"
+    },
+    {
       "videoId": "lrdelfCvUx0",
       "title": "NẾU KHÔNG CÓ GÌ ĐỔI THAY THÌ SÁNG MAI LÀ THỨ 2",
       "title_original": "NẾU KHÔNG CÓ GÌ ĐỔI THAY THÌ SÁNG MAI LÀ THỨ 2",
@@ -2188,17 +2199,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-13T17:39:54Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/piUzZQKz2Xk/maxresdefault.jpg"
-    },
-    {
-      "videoId": "ECkaIUDPAFo",
-      "title": "AIC 2026 瑞士輪W2D5-2026/12/13《Garena 傳說對決》",
-      "title_original": "AIC 2026 瑞士輪W2D5-2026/12/13《Garena 傳說對決》",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-13T17:39:14Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ECkaIUDPAFo/maxresdefault.jpg"
     }
   ]
 }
