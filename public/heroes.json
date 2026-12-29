@@ -4165,9 +4165,7 @@
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/c/c8/Roxie_avatar.jpg/revision/latest/scale-to-width-down/500?cb=20250112095728",
-      "related_videos": [
-        "P6rKCZZmgwE"
-      ]
+      "related_videos": []
     },
     {
       "id": "ryoma",
@@ -4361,11 +4359,13 @@
       "counters": [],
       "synergies": [],
       "tier": "B",
-      "tier_reason": "Xuất hiện 0 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 0)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/9/93/Slimz_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125053904",
-      "related_videos": []
+      "related_videos": [
+        "x_3Crbeq_1w"
+      ]
     },
     {
       "id": "stuart",
@@ -4923,5 +4923,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-29T10:41:56Z"
+  "updated_at": "2026-12-29T18:42:30Z"
 }
