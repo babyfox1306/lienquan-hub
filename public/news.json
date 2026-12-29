@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-29T02:18:24.504688",
+  "last_updated": "2026-12-29T10:41:56.652228",
   "total_news": 100,
   "news": [
+    {
+      "id": "74b7277825cf",
+      "title": "THÔNG BÁO VỀ BẢO MẬT TÀI KHOẢN LIÊN QUÂN",
+      "link": "https://lienquan.garena.vn/thong-bao-ve-bao-mat-tai-khoan-lien-quan/",
+      "summary": "<p>Thời gian gần đây, Hội đồng ghi nhận tình trạng xuất hiện nhiều đường dẫn và giao diện giả mạo các kênh chính thống của Liên Quân trên mạng xã hội nhằm thu thập trái [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/thong-bao-ve-bao-mat-tai-khoan-lien-quan/\">THÔNG BÁO VỀ BẢO MẬT TÀI KHOẢN LIÊN QUÂN</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
+      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/12/Thong-bao-bao-mat-tai-khoan-Lien-Quan-860x400-v2.webp",
+      "source": "Liên Quân Mobile Official",
+      "source_url": "https://lienquan.garena.vn/rss",
+      "published_at": "2026-12-29T08:43:35Z",
+      "crawled_at": "2026-12-29T10:41:26.049645",
+      "category": "tin tức",
+      "priority": 1
+    },
     {
       "id": "09247990d0c4",
       "title": "Nạp Quân Huy chào năm mới 2027!",
@@ -1286,19 +1299,6 @@
       "source_url": "https://lienquan.garena.vn/rss",
       "published_at": "2026-06-04T10:01:56Z",
       "crawled_at": "2026-06-04T11:00:03.064417",
-      "category": "tướng",
-      "priority": 1
-    },
-    {
-      "id": "fdcaa740f6df",
-      "title": "ĐIỀU CHỈNH GIỮA MÙA PB LỄ HỘI 5v5 – 04.06.2026",
-      "link": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-le-hoi-5v5-04-06-2026/",
-      "summary": "<p>Xin chào các Kiện Tướng, Liên Quân Mobile sẽ tiến hành cập nhật không gián đoạn cho máy chủ chính thức vào ngày 04/06/2026. Trong thời gian quy định, các Kiện tướng có thể tự chọn thời điểm [&#8230;]</p>\n<p>The post <a href=\"https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-le-hoi-5v5-04-06-2026/\">ĐIỀU CHỈNH GIỮA MÙA PB LỄ HỘI 5v5 – 04.06.2026</a> appeared first on <a href=\"https://lienquan.garena.vn\">Liên Quân Mobile</a>.</p>",
-      "image_url": "https://lienquan.garena.vn/wp-content/uploads/2026/06/IMG-HOR-0860x0400-088671-2.jpg",
-      "source": "Liên Quân Mobile Official",
-      "source_url": "https://lienquan.garena.vn/rss",
-      "published_at": "2026-06-03T04:22:23Z",
-      "crawled_at": "2026-06-03T05:33:27.456151",
       "category": "tướng",
       "priority": 1
     }
