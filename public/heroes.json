@@ -183,11 +183,12 @@
         "Baldum"
       ],
       "tier": "A",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 3, Score: 1)",
+      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 4, Score: 1)",
       "hot": true,
-      "hot_count": 3,
+      "hot_count": 4,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/4/40/Violet_Default.jpg/revision/latest/scale-to-width-down/500?cb=20180325101918",
       "related_videos": [
+        "uWCg02FFMaE",
         "IBDKT2d5oB8",
         "pmXx3Ar_8uY",
         "DtvkyHoFskw",
@@ -423,9 +424,7 @@
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/3/3f/The_Diminisher.png/revision/latest/scale-to-width-down/500?cb=20230721030441",
-      "related_videos": [
-        "pXIbm-UMPHM"
-      ]
+      "related_videos": []
     },
     {
       "id": "riktor",
@@ -4920,5 +4919,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-28T18:51:03Z"
+  "updated_at": "2026-12-29T02:18:24Z"
 }
