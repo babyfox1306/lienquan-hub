@@ -1,6 +1,17 @@
 {
   "videos": [
     {
+      "videoId": "VaCwQtxEOO0",
+      "title": "MÙA NÀY TUI LÊN CHIẾN TƯỚNG SỚM HƠN DỰ ĐỊNH",
+      "title_original": "MÙA NÀY TUI LÊN CHIẾN TƯỚNG SỚM HƠN DỰ ĐỊNH",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-29T20:48:19Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VaCwQtxEOO0/maxresdefault.jpg"
+    },
+    {
       "videoId": "x_3Crbeq_1w",
       "title": "Slimz Thức Tỉnh HAKI QUAN SÁT… Nhưng Suýt..?!",
       "title_original": "Slimz Thức Tỉnh HAKI QUAN SÁT… Nhưng Suýt..?!",
@@ -10,17 +21,6 @@
       "source": "youtube",
       "publishedAt": "2026-12-29T13:28:59Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/x_3Crbeq_1w/maxresdefault.jpg"
-    },
-    {
-      "videoId": "VaCwQtxEOO0",
-      "title": "MÙA NÀY TUI LÊN CHIẾN TƯỚNG SỚM HƠN DỰ ĐỊNH",
-      "title_original": "MÙA NÀY TUI LÊN CHIẾN TƯỚNG SỚM HƠN DỰ ĐỊNH",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-29T13:14:43Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/VaCwQtxEOO0/maxresdefault.jpg"
     },
     {
       "videoId": "3h4zrwd4vQk",
