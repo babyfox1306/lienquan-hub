@@ -1,17 +1,6 @@
 {
   "videos": [
     {
-      "videoId": "X0utjHHB4XU",
-      "title": "Top1 Quay Lai",
-      "title_original": "Top1 Quay Lai",
-      "translated": false,
-      "country": "VN",
-      "lang_original": "vi",
-      "source": "youtube",
-      "publishedAt": "2026-12-30T15:24:21Z",
-      "thumbnailUrl": "https://i.ytimg.com/vi/X0utjHHB4XU/maxresdefault.jpg"
-    },
-    {
       "videoId": "SXuKnxLxxcU",
       "title": "🔴 Heluuuuuuuu",
       "title_original": "🔴 Heluuuuuuuu",
@@ -19,8 +8,19 @@
       "country": "VN",
       "lang_original": "vi",
       "source": "youtube",
-      "publishedAt": "2026-12-30T15:20:59Z",
+      "publishedAt": "2026-12-30T19:14:14Z",
       "thumbnailUrl": "https://i.ytimg.com/vi/SXuKnxLxxcU/maxresdefault.jpg"
+    },
+    {
+      "videoId": "X0utjHHB4XU",
+      "title": "Top1 Quay Lai",
+      "title_original": "Top1 Quay Lai",
+      "translated": false,
+      "country": "VN",
+      "lang_original": "vi",
+      "source": "youtube",
+      "publishedAt": "2026-12-30T17:41:16Z",
+      "thumbnailUrl": "https://i.ytimg.com/vi/X0utjHHB4XU/maxresdefault.jpg"
     },
     {
       "videoId": "sOWvWe1rlWA",
