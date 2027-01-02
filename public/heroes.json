@@ -186,11 +186,12 @@
       "hot_count": 4,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/4/40/Violet_Default.jpg/revision/latest/scale-to-width-down/500?cb=20180325101918",
       "related_videos": [
+        "divNJ5v0lMg",
+        "-0hENCj1BhU",
         "DlHYX50lpnc",
         "uWCg02FFMaE",
         "IBDKT2d5oB8",
-        "pmXx3Ar_8uY",
-        "DtvkyHoFskw"
+        "pmXx3Ar_8uY"
       ]
     },
     {
@@ -375,9 +376,7 @@
       "hot": false,
       "hot_count": 0,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/1/1f/Hayate_profile.jpg/revision/latest/scale-to-width-down/500?cb=20200531224525",
-      "related_videos": [
-        "e3xN0S7jhsY"
-      ]
+      "related_videos": []
     },
     {
       "id": "florentino",
@@ -787,9 +786,9 @@
         "Krixi"
       ],
       "tier": "A",
-      "tier_reason": "Xuất hiện nhiều trong video/tin tức (Hot Count: 2, Score: 1)",
+      "tier_reason": "Được gán từ dữ liệu hạt giống (Seed A-Tier) do ít video mới (Hot Count: 1)",
       "hot": false,
-      "hot_count": 2,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/7/7c/Toro_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125082122",
       "related_videos": [
         "U10mB-LWOSo",
@@ -1266,8 +1265,7 @@
         "LTD47r-nnzA",
         "C8TyFTGNT-k",
         "i05M16pYHgk",
-        "6FPKsiqMuIg",
-        "QR-c0iLNWME"
+        "6FPKsiqMuIg"
       ]
     },
     {
@@ -1355,7 +1353,7 @@
         "Mina"
       ],
       "tier": "A",
-      "tier_reason": "Xuất hiện 2 lần trong video/tin tức 14 ngày qua (Score: 2)",
+      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 1)",
       "hot": false,
       "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/0/06/Elsu_Splash_Art.jpg/revision/latest/scale-to-width-down/500?cb=20260125051727",
@@ -4922,5 +4920,5 @@
       ]
     }
   ],
-  "updated_at": "2027-01-02T03:16:22Z"
+  "updated_at": "2027-01-02T11:16:50Z"
 }
