@@ -2715,12 +2715,14 @@
       },
       "counters": [],
       "synergies": [],
-      "tier": "B",
-      "tier_reason": "Xuất hiện 0 lần trong video/tin tức 14 ngày qua (Score: 0)",
+      "tier": "A",
+      "tier_reason": "Xuất hiện 1 lần trong video/tin tức 14 ngày qua (Score: 1)",
       "hot": false,
-      "hot_count": 0,
+      "hot_count": 1,
       "thumbnail": "https://static.wikia.nocookie.net/strikeofkings_gamepedia_en/images/7/7f/Biron_itadori.jpg/revision/latest/scale-to-width-down/500?cb=20250109145933",
-      "related_videos": []
+      "related_videos": [
+        "XpH5FI2r4Rs"
+      ]
     },
     {
       "id": "bonnie",
@@ -4920,5 +4922,5 @@
       ]
     }
   ],
-  "updated_at": "2027-01-01T22:41:05Z"
+  "updated_at": "2027-01-02T03:16:22Z"
 }
